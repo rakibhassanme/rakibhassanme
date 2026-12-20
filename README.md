@@ -1,6 +1,4 @@
-### Rakib Hassan
-
-I'm Rakib, a full-stack developer from Khulna, Bangladesh. I build web apps and AI products that keep working as they grow. Open to remote roles and freelance work.
+Hi, I'm Rakib — a full-stack developer based in Khulna, Bangladesh. I build web apps and AI products that keep working as they grow. Open to remote roles and freelance work.
 
 Next.js · TypeScript · Node.js · PostgreSQL · Prisma · Stripe · AI
 
