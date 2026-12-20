@@ -1,4 +1,4 @@
-Hi, I'm Rakib — a full-stack developer based in Khulna, Bangladesh. I build web apps and AI products that keep working as they grow. Open to remote roles and freelance work.
+I'm Rakib. I build full-stack applications and AI products with a focus on reliability and real-world performance. For me, good engineering means systems that keep working as they grow.
 
 Next.js · TypeScript · Node.js · PostgreSQL · Prisma · Stripe · AI
 
